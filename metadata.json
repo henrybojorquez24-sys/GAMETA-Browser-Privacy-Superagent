@@ -1,0 +1,6 @@
+{
+  "name": "GAMETA Browser — Privacy & Superagent",
+  "description": "Navegador web con bloqueo avanzado de anuncios y rastreadores, búsqueda privada DuckDuckGo, Duck.ai y modo automático con superagente de IA GAMETA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

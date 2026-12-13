@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#030914">
+<title>SkanerAI Incógnito · WELFT Browser Studio</title>
+<style>
+:root{--bg:#020713;--panel:rgba(7,22,39,.83);--line:rgba(115,224,255,.55);--cyan:#53eaff;--blue:#168dff;--mint:#70f5d0;--muted:#a9c3d6;--gold:#ff9a48}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 60% 45%,#08284a 0,#041426 32%,#020713 72%);color:#f3fbff;font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.45;background-image:radial-gradient(#b6f6ff 1px,transparent 1.5px),radial-gradient(#4bcaff 1px,transparent 1.5px);background-size:91px 91px,137px 137px;background-position:10px 20px,50px 70px;z-index:-1}
+button,input{font:inherit}button{cursor:pointer}.app{display:grid;grid-template-columns:218px minmax(0,1fr);min-height:100vh}.side{padding:19px 13px;border-right:1px solid #163b54;background:rgba(1,9,20,.88);position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:17px;z-index:5}.brand{padding:14px 12px;border:1px solid #2a617d;border-radius:17px;background:linear-gradient(140deg,#102a42,#071321);box-shadow:0 0 22px #21cfff22}.brandline{display:flex;align-items:center;gap:9px;font-size:25px;font-weight:850;letter-spacing:-1px}.flame{font-size:31px;filter:drop-shadow(0 0 9px #ff8d42)}.brand small{display:block;color:#c6e5f4;margin-top:5px}.nav{display:grid;gap:5px}.nav button{color:#d9efff;background:transparent;border:1px solid transparent;border-radius:10px;text-align:left;padding:11px 12px}.nav button:hover,.nav button.active{background:#0b2b43;border-color:#1e6b8a;color:#76efff}.sidefoot{margin-top:auto;color:#8fb7c8;font-size:12px}.main{min-width:0;padding:18px clamp(14px,3vw,38px) 30px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}.top .tag{color:#bdefff;letter-spacing:.13em;font-size:11px}.toplinks{display:flex;gap:9px;flex-wrap:wrap}.pill,.toplinks a{border:1px solid #32617a;background:#071b2d;color:#e8faff;padding:8px 12px;border-radius:999px;text-decoration:none;font-size:13px}.hero{text-align:center;position:relative;padding:25px 12px 20px;isolation:isolate}.hero h1{font-size:clamp(32px,5vw,58px);line-height:1.05;margin:0 0 10px;text-shadow:0 0 22px #5ceaff77;letter-spacing:-1.8px}.hero h1 span{color:#79edff}.hero p{color:#c7e1f2;max-width:760px;margin:0 auto}.shield{display:inline-flex;border:1px solid #5eeeff;border-radius:50%;width:35px;height:35px;align-items:center;justify-content:center;margin-left:8px;box-shadow:0 0 18px #4eeeff55}.searchbox{max-width:950px;margin:20px auto 13px;padding:7px;display:flex;gap:8px;align-items:center;border:1px solid #8deeff;border-radius:17px;background:rgba(2,13,26,.82);box-shadow:0 0 22px #3bcfff55,inset 0 0 15px #2c9dcc22;position:relative;z-index:2}.searchbox .glass{font-size:23px;padding-left:9px}.searchbox input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:white;padding:10px 4px;font-size:16px}.searchbox input::placeholder{color:#8baec4}.searchbox button,.send{border:0;border-radius:12px;background:linear-gradient(120deg,#54efff,#5bb7ff);color:#001522;font-weight:800;padding:11px 17px}.tabs{display:flex;justify-content:center;gap:7px;flex-wrap:wrap;margin:10px 0 18px}.tabs button{border:1px solid #315a72;background:#081a2b;color:#c9e7f7;padding:8px 15px;border-radius:10px}.tabs button.active{background:#0d4054;border-color:#56eaff;color:#fff}.globe{position:absolute;z-index:-1;width:min(76vw,690px);aspect-ratio:1;border-radius:50%;left:50%;top:55%;transform:translate(-50%,-35%);opacity:.52;background:radial-gradient(circle at 37% 32%,#b8f5ff 0 1px,transparent 2px),radial-gradient(ellipse at 50% 48%,#1478b9 0,#0a3b67 40%,#03182e 67%,transparent 70%);box-shadow:inset -28px -15px 60px #000b,inset 10px 5px 45px #4be7ff55,0 0 65px #1e9eff55;overflow:hidden}.globe:before,.globe:after{content:"";position:absolute;inset:7%;border:1px solid #65dfff88;border-radius:50%;transform:scaleX(.48)}.globe:after{transform:scaleX(.78) rotate(90deg);border-color:#3abaff77}.gridglobe{position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 24px,#6bdcff55 25px 26px),repeating-linear-gradient(90deg,transparent 0 24px,#6bdcff44 25px 26px);mask-image:radial-gradient(circle,#000 35%,transparent 70%);border-radius:50%}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:950px;margin:20px auto;position:relative;z-index:1}.card{border:1px solid #6bdfff88;border-radius:16px;padding:18px;background:linear-gradient(145deg,rgba(9,31,52,.9),rgba(2,13,27,.88));box-shadow:0 0 20px #29caff20;min-height:150px}.card h3{margin:0 0 8px;font-size:18px}.card p{color:#c1d9e8;margin:0 0 13px}.status{display:inline-block;color:#a9ffe3;background:#0b554b88;border:1px solid #3cb99b66;border-radius:8px;padding:5px 9px;font-size:12px;font-weight:700}.chat{max-width:950px;margin:18px auto;border:1px solid #65dfff99;border-radius:18px;background:rgba(2,14,27,.94);padding:18px;box-shadow:0 0 24px #22caff24;position:relative;z-index:1}.chathead{display:flex;align-items:center;gap:12px}.avatar{width:60px;height:60px;flex:none;border-radius:50%;position:relative;background:radial-gradient(circle at 50% 55%,#f5d6c9 0 27%,transparent 28%),radial-gradient(ellipse at 50% 35%,#f48bc7 0 39%,transparent 40%),linear-gradient(135deg,#142b50,#071326);border:2px solid #8cefff;box-shadow:0 0 20px #53eaff66;animation:bob 2.4s ease-in-out infinite}.avatar:before{content:"";position:absolute;left:20px;top:32px;width:4px;height:4px;background:#18263c;border-radius:50%;box-shadow:14px 0 #18263c}.avatar:after{content:"";position:absolute;left:26px;top:42px;width:9px;height:4px;border-bottom:2px solid #a84e79;border-radius:50%}@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-5px) rotate(2deg)}}.chathead h2{font-size:19px;margin:0}.chathead p{margin:3px 0;color:#9ebfd2;font-size:13px}.messages{margin:15px 0;display:grid;gap:9px;max-height:220px;overflow:auto}.msg{padding:10px 13px;border-radius:12px;background:#0b263d;color:#dff6ff;max-width:88%;border:1px solid #1c526d}.msg.me{margin-left:auto;background:#103e50;border-color:#367f92}.composer{display:flex;gap:8px}.composer input{flex:1;min-width:0;background:#04111f;border:1px solid #32647d;color:#fff;border-radius:11px;padding:12px;outline:none}.quick{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}.quick button{background:#091f32;color:#bdeeff;border:1px solid #28536b;border-radius:9px;padding:7px 10px;font-size:12px}.foot{text-align:center;color:#91e9cb;font-size:12px;margin:20px auto 0}.notice{max-width:950px;margin:12px auto 0;padding:10px 13px;border-left:3px solid #ffb15c;background:#241a12;color:#f8d7b6;font-size:12px;border-radius:5px}
+@media(max-width:760px){.app{grid-template-columns:1fr}.side{position:relative;height:auto;padding:10px;display:block;border-right:0;border-bottom:1px solid #163b54}.brand{display:flex;justify-content:space-between;align-items:center;padding:8px 11px}.brand small{max-width:140px;text-align:right}.nav{display:flex;overflow:auto;margin-top:8px;gap:5px}.nav button{white-space:nowrap;padding:8px 10px;font-size:13px}.sidefoot{display:none}.main{padding:12px 12px 25px}.hero{padding-top:20px}.globe{width:105vw;top:52%}.cards{gap:9px}.card{padding:13px;min-height:165px}.card h3{font-size:15px}.card p{font-size:13px}.top{align-items:flex-start}.toplinks a{font-size:11px;padding:7px 9px}}
+@media(max-width:420px){.cards{grid-template-columns:1fr}.card{min-height:unset}.searchbox button{padding:10px 12px}.hero p{font-size:13px}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="side">
+  <div class="brand"><div class="brandline"><span class="flame">🔥</span> SkanerAI</div><small>WELFT · navegador privado</small></div>
+  <nav class="nav" aria-label="Navegación">
+    <button class="active" data-section="inicio">⌂ Inicio</button>
+    <button data-section="privado">◉ Privado</button>
+    <button data-section="studio">✧ Studio IA</button>
+    <button data-section="agentes">♙ Superagentes</button>
+    <button data-section="historial">◷ Historial local</button>
+    <button data-section="ayuda">▤ Documentación</button>
+  </nav>
+  <div class="sidefoot">SXC-net · Interfaz local<br>Sin telemetría añadida por esta página</div>
+</aside>
+<main class="main" id="inicio">
+  <header class="top"><div><div class="tag">MATRIX GROUP · SXC-NET</div><strong>WELFT Browser Studio</strong></div><div class="toplinks"><a href="https://sistemobile.ai.studio/" target="_blank" rel="noopener">Abrir Sistemobile ↗</a><a href="https://chromeium.com" target="_blank" rel="noopener">Chromeium ↗</a></div></header>
+  <section class="hero">
+    <div class="globe"><div class="gridglobe"></div></div>
+    <h1>SkanerAI <span>Incógnito</span><i class="shield">✓</i></h1>
+    <p>Buscador privado autónomo · Studio inteligente · Superagentes de asistencia<br>Una interfaz adaptable para laptop y celular.</p>
+    <form class="searchbox" id="searchForm"><span class="glass">⌕</span><input id="query" autocomplete="off" placeholder="Buscar en la web o escribir una dirección…" aria-label="Buscar"><button type="submit">Buscar ↗</button></form>
+    <div class="tabs"><button class="active" data-engine="web">◎ Todo</button><button data-engine="news">▤ Noticias</button><button data-engine="images">▧ Imágenes</button><button data-engine="maps">⌖ Mapas</button><button data-engine="files">▣ Archivos</button></div>
+  </section>
+  <section class="cards" id="studio">
+    <article class="card"><h3>🌐 Google Integration Hub</h3><p>Acceso directo a servicios web y herramientas conectadas desde tus plataformas.</p><span class="status">Enlace listo · abre Sistemobile</span></article>
+    <article class="card"><h3>🛡 Cifrado y privacidad</h3><p>La interfaz no envía consultas a un servidor propio ni guarda un historial en esta página.</p><span class="status">Sin API integrada</span></article>
+    <article class="card" id="privado"><h3>◉ Modo privado</h3><p>Las búsquedas se abren en una pestaña nueva. El modo incógnito real depende del navegador del dispositivo.</p><span class="status">Sin historial local</span></article>
+    <article class="card"><h3>✧ Control de huella digital</h3><p>Panel informativo. No bloquea rastreadores ni oculta la IP por sí solo.</p><span class="status">Protección del navegador requerida</span></article>
+  </section>
+  <section class="chat" id="agentes">
+    <div class="chathead"><div class="avatar" aria-label="Avatar animado de Musa"></div><div><h2>Musa · Superagente de Studio</h2><p>Avatar demostrativo con movimiento CSS · asistente local sin API</p></div></div>
+    <div class="messages" id="messages" aria-live="polite"><div class="msg">Hola. Soy Musa. Puedo ayudarte a abrir tus plataformas y organizar una búsqueda desde esta demostración local.</div></div>
+    <form class="composer" id="chatForm"><input id="chatInput" placeholder="Escribe una instrucción para Musa…" autocomplete="off"><button class="send" type="submit">Enviar</button></form>
+    <div class="quick"><button data-action="studio">Abrir Studio IA</button><button data-action="browser">Abrir navegador Chromeium</button><button data-action="help">¿Qué puede hacer esta demo?</button></div>
+  </section>
+  <section class="notice" id="ayuda"><strong>Importante:</strong> esta es una maqueta HTML autónoma, no un navegador completo. Sin APIs no puede controlar la CPU, abrir pestañas de incógnito forzadas, sincronizar dispositivos, ejecutar agentes remotos ni generar videos reales del avatar. Los enlaces abren los servicios externos; la conexión y las funciones inteligentes deben implementarse dentro de esas plataformas.</section>
+  <footer class="foot">Estado de la interfaz: local · 0 consultas enviadas por esta página · Musa demo activa</footer>
+</main>
+</div>
+<script>
+(()=> {
+ const $=s=>document.querySelector(s), $$=s=>document.querySelectorAll(s);
+ let engine='web';
+ const destinations={web:'https://www.google.com/search?q=',news:'https://www.google.com/search?tbm=nws&q=',images:'https://www.google.com/search?tbm=isch&q=',maps:'https://www.google.com/maps/search/',files:'https://www.google.com/search?q='};
+ function openSearch(q){q=q.trim();if(!q)return;let url;if(/^https?:\\/\\//i.test(q))url=q;else url=destinations[engine]+encodeURIComponent(q);window.open(url,'_blank','noopener,noreferrer');}
+ $('#searchForm').addEventListener('submit',e=>{e.preventDefault();openSearch($('#query').value)});
+ $$('.tabs button').forEach(b=>b.addEventListener('click',()=>{$$('.tabs button').forEach(x=>x.classList.remove('active'));b.classList.add('active');engine=b.dataset.engine;}));
+ $$('.nav button').forEach(b=>b.addEventListener('click',()=>{$$('.nav button').forEach(x=>x.classList.remove('active'));b.classList.add('active');let id=b.dataset.section;let el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});}));
+ const messages=$('#messages');
+ function say(text,who='bot'){const d=document.createElement('div');d.className='msg'+(who==='me'?' me':'');d.textContent=text;messages.appendChild(d);messages.scrollTop=messages.scrollHeight;}
+ function agentReply(q){const s=q.toLowerCase();if(s.includes('studio')||s.includes('sistemobile')){say('Abriendo Sistemobile en una pestaña nueva.');window.open('https://sistemobile.ai.studio/','_blank','noopener,noreferrer');}
+ else if(s.includes('chrome')||s.includes('navegador')){say('Abriendo Chromeium en una pestaña nueva.');window.open('https://chromeium.com','_blank','noopener,noreferrer');}
+ else if(s.includes('video')||s.includes('avatar'))say('En esta versión el avatar tiene una animación CSS en bucle. Para videos cortos reales y expresiones generadas se necesita un motor de video o IA externo.');
+ else if(s.includes('cpu')||s.includes('celular')||s.includes('laptop'))say('La página se adapta a pantallas de laptop y celular. No puede controlar CPU, archivos ni otras aplicaciones del dispositivo desde un HTML normal.');
+ else say('Esta versión funciona sin API: puedo abrir Sistemobile, Chromeium y búsquedas web. Para respuestas inteligentes y agentes conectados, la lógica debe vivir en tu plataforma Sistemobile o en un servidor autorizado.');
+ }
+ $('#chatForm').addEventListener('submit',e=>{e.preventDefault();const q=$('#chatInput').value.trim();if(!q)return;say(q,'me');$('#chatInput').value='';agentReply(q);});
+ $$('[data-action]').forEach(b=>b.addEventListener('click',()=>{const a=b.dataset.action;if(a==='studio')agentReply('Abrir Sistemobile Studio');else if(a==='browser')agentReply('Abrir navegador Chromeium');else say('Demo sin APIs: buscador con enlaces, paneles informativos, avatar animado y accesos a tus plataformas. No almacena chats ni historial.');}));
+})();
+</script>
+</body>
+</html>
