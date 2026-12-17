@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Search, Bot, ShieldCheck, PlaySquare, Globe, BookOpen, Code2, ArrowRight, Sparkles, Mic, Brain, FileUp, Layers } from 'lucide-react';
+import { Search, Bot, ShieldCheck, PlaySquare, Globe, BookOpen, Code2, ArrowRight, Sparkles, Mic, Brain, FileUp, Layers, Mail, Cloud, Smartphone } from 'lucide-react';
 import type { BookmarkItem, PrivacyStats } from '../types/browser';
 
 interface BrowserHomeViewProps {
@@ -39,6 +39,24 @@ const QUICK_SITES = [
     subtitle: 'Modo DuckPlayer',
     url: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
     icon: PlaySquare,
+  },
+  {
+    title: 'MSN correo digital',
+    subtitle: 'Correo del ecosistema',
+    url: 'https://msn-digital.ai.studio',
+    icon: Mail,
+  },
+  {
+    title: 'Sistemobile DC · Nube',
+    subtitle: 'Nube de datos',
+    url: 'https://sistemobile-dc.ai.studio',
+    icon: Cloud,
+  },
+  {
+    title: 'Sistemobile',
+    subtitle: 'Ecosistema principal',
+    url: 'https://sistemobile.ai.studio',
+    icon: Smartphone,
   },
 ];
 
@@ -81,39 +99,39 @@ export default function BrowserHomeView({
   return (
     <div className="min-h-full flex flex-col justify-between px-6 py-10 md:py-14 max-w-5xl mx-auto">
       <div className="space-y-8">
-        {/* Brand Emblem + Headline */}
-        <div className="flex flex-col items-center text-center space-y-3">
-          <div className="flex items-center gap-3">
-            <svg
-              width="44"
-              height="44"
-              viewBox="0 0 44 44"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-              aria-hidden="true"
-            >
-              <path
-                d="M22 3L38 9.5V21C38 30.8 31.1 38.6 22 41C12.9 38.6 6 30.8 6 21V9.5L22 3Z"
-                fill="#DE5833"
+        {/* Official Cover + Brand Emblem + Headline */}
+        <div className="max-w-2xl mx-auto rounded-2xl border border-amber-400/25 bg-[#0D1219]/85 backdrop-blur-md p-4 sm:p-5 shadow-xl">
+          <div className="flex flex-col sm:flex-row items-center gap-5">
+            <div className="relative w-32 h-36 sm:w-36 sm:h-40 rounded-xl overflow-hidden border border-amber-400/40 bg-black shadow-lg shrink-0">
+              <img
+                src="/gameta-logo.jpg"
+                alt="Portada oficial de GAMETA Browser"
+                className="h-full w-full object-contain object-center"
               />
-              <path
-                d="M22 10.5C16.8 10.5 13.5 14 13.5 18.6C13.5 23.2 17.2 26.2 22 26.2C26.2 26.2 28.8 24 29.6 21H22V17.4H33.5C33.8 18.3 33.9 19.3 33.9 20.4C33.9 27.1 29.1 31.5 22 31.5C14.8 31.5 9.8 26.2 9.8 18.6C9.8 11.4 15.1 6.5 22 6.5C25.5 6.5 28.5 7.8 30.7 10L27.7 12.8C26.2 11.4 24.3 10.5 22 10.5Z"
-                fill="#FFFFFF"
-              />
-            </svg>
-            <div className="text-left">
-              <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-white drop-shadow-sm">
-                GAMETA Browser
-              </h1>
-              <p className="text-xs md:text-sm text-amber-300/90">
-                DuckDuckGo Search · Protection. Privacy. Peace of mind.
+            </div>
+
+            <div className="flex-1 flex flex-col items-center sm:items-start text-center sm:text-left space-y-2.5">
+              <div className="flex items-center gap-3">
+                <img
+                  src="/gameta-logo.jpg"
+                  alt="Logo de GAMETA Browser"
+                  className="h-11 w-11 rounded-xl object-cover border border-amber-400/50 bg-black shadow-sm shrink-0"
+                />
+                <div className="text-left">
+                  <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-white drop-shadow-sm">
+                    GAMETA Browser
+                  </h1>
+                  <p className="text-xs md:text-sm text-amber-300/90">
+                    DuckDuckGo Search · Protection. Privacy. Peace of mind.
+                  </p>
+                </div>
+              </div>
+
+              <p className="max-w-xl text-sm md:text-base text-slate-200 text-balance">
+                Navegación privada sin anuncios invasivos, reproductor sin rastreo y modo automático con el superagente inteligente GAMETA.
               </p>
             </div>
           </div>
-
-          <p className="max-w-xl text-sm md:text-base text-slate-200 text-balance">
-            Navegación privada sin anuncios invasivos, reproductor sin rastreo y modo automático con el superagente inteligente GAMETA.
-          </p>
         </div>
 
         {/* Mode Switch + Central Search / Superagent Bar */}
@@ -297,7 +315,7 @@ export default function BrowserHomeView({
               DuckPlayer + Lector anti-anuncios
             </span>
           </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
             {QUICK_SITES.map((site) => {
               const Icon = site.icon;
               return (
